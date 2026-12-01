@@ -5,10 +5,8 @@
 <h4>Architect, package, audit, and launch production-grade AI agent skills with universal harness compatibility</h4>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.9+](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
+[![Python: 3.9+](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
 [![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
-[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Python%20Stdlib%20Only-green.svg)](scripts/audit_skill_repo.py)
-[![Harnesses: Universal](https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Gemini%20%7C%20Cursor%20%7C%20Windsurf%20%7C%20Codex-purple.svg)](#-quickstart-60-second-install)
 [![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
 [![Quality: 100/100](https://img.shields.io/badge/SkillEvaluator-100%2F100%20Grade%20A-76B900.svg)](#-validation--quality-gates)
 
@@ -17,6 +15,14 @@
 > ⚡ **Core Operating Axiom:** Three battle-tested agent skills with deterministic verification scripts and a 20-second Before/After terminal demo outperform 500 unvetted markdown prompts every time.
 
 **`skill-forge`** turns internal agent workflows into production-grade, universally compatible open-source skill repositories that earn adoption through **clear packaging, 60-second installation, visual proof, and engineering substance** rather than marketing hype.
+
+<div align="center">
+
+![skill-forge terminal demo](assets/demo.gif)
+
+<sub>Automated 18-second Before vs. After terminal demo generated deterministically with Charm vhs (<a href="assets/demo.tape">assets/demo.tape</a>).</sub>
+
+</div>
 
 ---
 
@@ -129,6 +135,44 @@ git clone --depth 1 https://github.com/agent-skills/skill-forge.git ~/.agent-ski
   done
 ```
 </details>
+
+---
+
+## 📐 System Architecture
+
+The following diagram illustrates how `skill-forge` transforms internal agent workflows into verified, launch-ready skill repositories:
+
+```mermaid
+flowchart TD
+    subgraph Spec["1. Specification & Context"]
+        A["Workflow / Prompt Pattern"] --> B[".agents/skill-spec.md"]
+        B --> C["SKILL.md Contract (under 500 lines)"]
+        D["references/viral-repo-playbook.md"] -.-> C
+    end
+
+    subgraph Audit["2. Deterministic Audit Engine"]
+        C --> E["scripts/audit_skill_repo.py"]
+        E --> F{"12 Rule Quality Gates"}
+        F -->|"Violations Found (Exit 1)"| G["Remediation Diagnostics"]
+        G --> C
+        F -->|"Clean Audit (Exit 0)"| H["Production-Ready Status"]
+    end
+
+    subgraph Distribute["3. Multi-Harness Packaging & Proof"]
+        H --> I["assets/demo.tape (Charm vhs)"]
+        I --> J["assets/demo.gif (Visual Proof)"]
+        H --> K["Universal Harness Matrix (6 Targets)"]
+        K --> L["Antigravity, Claude, Gemini, Cursor, Windsurf, Codex"]
+    end
+
+    subgraph Launch["4. Ethical Launch Campaign"]
+        H --> M["Launch Kit Engine (--generate-launch-kit)"]
+        M --> N["01-show-hn.md (Show HN)"]
+        M --> O["02-reddit-value-post.md (Reddit)"]
+        M --> P["03-x-video-thread.md (X / Twitter)"]
+        M --> Q["04-aggregator-pr.md (Awesome Lists)"]
+    end
+```
 
 ---
 
