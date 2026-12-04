@@ -40,7 +40,7 @@
 
   <!-- Top Metadata Row -->
   <g class="mono" font-size="12" letter-spacing="2.2">
-    <text x="80" y="52" class="dim">SKILL-FORGE / MAIN / AI AGENT SKILL ARCHITECTURE & PACKAGING STANDARD</text>
+    <text x="80" y="52" class="dim">SKILL-FORGE / MAIN / AI AGENT SKILL ARCHITECTURE &amp; PACKAGING STANDARD</text>
     <text x="1840" y="52" text-anchor="end" class="muted">github.com/aroucadi/skill-forge</text>
   </g>
   <line x1="80" y1="72" x2="1840" y2="72" stroke="#1d1f2b"/>
@@ -95,7 +95,7 @@
       
       <text x="0" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="24" y="40" class="white" font-weight="800" letter-spacing="1.5">OPEN AGENT SKILLS SPEC</text>
-      <text x="24" y="60" class="muted">Standardized SKILL.md frontmatter & architecture</text>
+      <text x="24" y="60" class="muted">Standardized SKILL.md frontmatter &amp; architecture</text>
       <text x="600" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="624" y="40" class="white" font-weight="800" letter-spacing="1.5">ZERO EXTERNAL DEPS</text>
       <text x="624" y="60" class="muted">Self-contained scripts with standard library purity</text>
@@ -122,7 +122,7 @@
       <text x="147" y="66" font-size="52" fill="#f59e0b">100%</text>
       <text x="440" y="66" font-size="52" fill="#f59e0b">5</text>
       <text x="733" y="66" font-size="52" fill="#f59e0b">0</text>
-      <text x="1027" y="66" font-size="52" fill="#ef4444"><500</text>
+      <text x="1027" y="66" font-size="52" fill="#ef4444">&lt;500</text>
       <text x="1320" y="66" font-size="52" fill="#ef4444">100/100</text>
       <text x="1613" y="66" font-size="52" fill="#f6b44b">MIT</text>
       
