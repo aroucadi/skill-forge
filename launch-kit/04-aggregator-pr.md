@@ -5,11 +5,11 @@
 `Add skill-forge — Use when designing, packaging, auditing, and preparing open-source...`
 
 ## Markdown Entry Line (Adapt to Target Repo's Exact Style)
-`- [skill-forge](https://github.com/agent-skills/skill-forge) - Use when designing, packaging, auditing, and preparing open-source launches for cross-harness AI agent skill repositories following the Open Agent Skills Standard.`
+`- [skill-forge](https://github.com/aroucadi/skill-forge) - Use when designing, packaging, auditing, and preparing open-source launches for cross-harness AI agent skill repositories following the Open Agent Skills Standard.`
 
 ## Pull Request Description
 
-Adds [`skill-forge`](https://github.com/agent-skills/skill-forge) to the appropriate category.
+Adds [`skill-forge`](https://github.com/aroucadi/skill-forge) to the appropriate category.
 
 - **Purpose:** Use when designing, packaging, auditing, and preparing open-source launches for cross-harness AI agent skill repositories following the Open Agent Skills Standard.
 - **Included Skills (1):**
