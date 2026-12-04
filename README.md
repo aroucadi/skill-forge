@@ -1,28 +1,31 @@
-<div align="center">
+![skill-forge banner](assets/banner-v2.svg)
 
-# ⚒️ skill-forge
+# skill-forge
 
-<h4>Architect, package, audit, and launch production-grade AI agent skills with universal harness compatibility</h4>
+> Architect, package, audit, and launch production-grade AI agent skills with universal harness compatibility. · **100% SPEC COMPLIANT** · 5 HARNESSES · **0 PIP DEPS** · OPEN SKILLS STANDARD · ZERO PIP DEPS.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.10+](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
-[![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
-[![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
-[![Quality: 100/100](https://img.shields.io/badge/SkillEvaluator-100%2F100%20Grade%20A-76B900.svg)](#-validation--quality-gates)
+Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
 
-</div>
+<p align="center">
+  <a href="https://github.com/aroucadi/skill-forge/actions">
+    <img src="https://img.shields.io/badge/CI-Passing-f59e0b?style=flat-square" alt="CI" />
+  </a>
+  <a href="https://github.com/aroucadi/skill-forge/releases">
+    <img src="https://img.shields.io/badge/Release-v1.2.0-ef4444?style=flat-square" alt="Release" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-f6b44b?style=flat-square" alt="License" />
+  </a>
+  <a href="https://github.com/aroucadi/skill-forge">
+    <img src="https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Codex-brightgreen?style=flat-square" alt="Harnesses" />
+  </a>
+</p>
+
+---
 
 > ⚡ **Core Operating Axiom:** Three battle-tested agent skills with deterministic verification scripts and a 20-second Before/After terminal demo outperform 500 unvetted markdown prompts every time.
 
 **`skill-forge`** turns internal agent workflows into production-grade, universally compatible open-source skill repositories that earn adoption through **clear packaging, 60-second installation, visual proof, and engineering substance** rather than marketing hype.
-
-<div align="center">
-
-![skill-forge terminal demo](assets/demo.gif)
-
-<sub>Automated 18-second Before vs. After terminal demo generated deterministically with Charm vhs (<a href="assets/demo.tape">assets/demo.tape</a>).</sub>
-
-</div>
 
 ---
 
